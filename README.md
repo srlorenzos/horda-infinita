@@ -4,7 +4,7 @@
 
 **Roguelite de sobrevivência contra hordas.** Escolha um herói absurdo, sobreviva a ondas cada vez maiores, suba de nível, monte sua build com cartas e enfrente os chefes.
 
-### [▶ Jogar agora no navegador](https://horda-infinita.netlify.app) · [⬇ Baixar para PC e Android](https://horda-infinita.netlify.app/baixar.html)
+### [▶ Jogar agora no navegador](https://horda.coube.shop) · [⬇ Baixar para PC e Android](https://horda.coube.shop/baixar.html)
 
 ![Partida do Horda Infinita: o herói no centro cercado pela horda](media/gameplay.png)
 
